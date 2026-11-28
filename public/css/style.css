@@ -3615,6 +3615,73 @@ input#nav-toggle:checked ~ #nav-menu {
 h1, h2 {
   margin-bottom: 16px;
 }
+h1, h2 {
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+.moto-course-card {
+  background-color: #181B1F;
+  border: 1px solid #2A2F37;
+  border-radius: 16px;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.moto-course-card:hover {
+  border-color: rgba(255, 107, 43, 0.55);
+  transform: translateY(-2px);
+}
+.moto-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: rgba(255, 107, 43, 0.14);
+  color: #FF8A57;
+  border: 1px solid rgba(255, 107, 43, 0.3);
+}
+.education {
+  background-color: #111315;
+  border: 1px solid #2A2F37;
+  border-radius: 14px;
+  padding: 22px 24px;
+  height: 100%;
+  transition: border-color 0.2s ease;
+}
+.education:hover {
+  border-color: #3B424E;
+}
+.education__date {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #FF6B2B;
+  background: rgba(255, 107, 43, 0.12);
+  padding: 3px 10px;
+  border-radius: 9999px;
+  margin-bottom: 10px;
+}
+.education__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #F8FAFC;
+  margin-bottom: 8px;
+}
+.education__degree {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #B8C0CC;
+}
+.booking-section-box {
+  background-color: #181B1F;
+  border: 1px solid #2A2F37;
+  border-radius: 16px;
+  padding: 24px;
+  overflow: hidden;
+}
 @layer base {
   input:where([type='text']),input:where(:not([type])),input:where([type='email']),input:where([type='url']),input:where([type='password']),input:where([type='number']),input:where([type='date']),input:where([type='datetime-local']),input:where([type='month']),input:where([type='search']),input:where([type='tel']),input:where([type='time']),input:where([type='week']),select:where([multiple]),textarea,select {
     appearance: none;
